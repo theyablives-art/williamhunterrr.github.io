@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --iaa-bg-main: #020611;
+    --iaa-bg-secondary: #040B18;
+    --iaa-bg-card: #081224;
+    --iaa-accent-blue: #102446;
+    --iaa-gold: #C5A45A;
+    --iaa-text-main: #F1F3F7;
+    --iaa-text-secondary: #A8B2C3;
+  }
+
+  html {
+    background-color: #020611;
+    color: #F1F3F7;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Plus Jakarta Sans", "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+    background-color: #020611;
+    color: #F1F3F7;
+    overflow-x: hidden;
+  }
+
+  html[dir="rtl"] body {
+    font-family: "IBM Plex Sans Arabic", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: "Barlow Condensed", "IBM Plex Sans Arabic", sans-serif;
+}
+
+html[dir="rtl"] .font-display {
+  font-family: "IBM Plex Sans Arabic", "Barlow Condensed", sans-serif;
+}
+
+.font-signature {
+  font-family: "Cormorant Garamond", "IBM Plex Sans Arabic", Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle tactical architectural grid */
+.iaa-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(197, 164, 90, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(197, 164, 90, 0.032) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Custom sleek dark-navy scrollbar for CV dossier */
+.iaa-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.iaa-scrollbar::-webkit-scrollbar-track {
+  background: #020611;
+}
+
+.iaa-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(197, 164, 90, 0.35);
+  border-radius: 3px;
+}
+
+.iaa-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(197, 164, 90, 0.65);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

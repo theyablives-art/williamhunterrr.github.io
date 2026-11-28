@@ -1,0 +1,8 @@
+{
+  "name": "International Affairs Agency — Recruitment File",
+  "description": "Classified intelligence recruitment application portal for William Hunter, applying for Intelligence Agent (M.T) within the International Affairs Agency (IAA).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
